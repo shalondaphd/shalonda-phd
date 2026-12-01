@@ -116,6 +116,16 @@
   .central-q{margin:26px 0 4px;padding:26px 28px;border:1px solid var(--line);border-radius:22px;background:var(--surface);text-align:center}
   .central-q .q-label{font-size:12.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--gold);margin:0 0 10px}
   .central-q blockquote{margin:0;font-family:"Newsreader",Georgia,serif;font-size:27px;font-style:italic;line-height:1.35;color:var(--forest)}
+  .method-statement{max-width:760px;margin:22px 0 4px;font-size:17.5px;line-height:1.65}
+
+  .selected-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  @media(max-width:760px){ .selected-grid{grid-template-columns:1fr} }
+  .sel-card{display:flex;flex-direction:column}
+  .sel-year{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);display:block;margin-bottom:8px}
+  .sel-title{font-family:"Newsreader",Georgia,serif;font-size:21px;font-weight:600;line-height:1.3;margin:0 0 8px}
+  .sel-desc{margin:0;color:var(--muted);font-size:15.5px;line-height:1.6}
+  .sel-coauthors{margin:10px 0 0;color:var(--muted);font-size:15.5px;line-height:1.6}
+  .sel-link{margin-top:auto;padding-top:16px;font-weight:700;font-size:15px}
   @media(max-width:560px){ .central-q blockquote{font-size:22px} }
   .framework{max-width:820px;margin-top:30px}
   .framework h3{font-family:"Newsreader",Georgia,serif;font-size:25px;font-weight:600;line-height:1.25;margin:0 0 10px}
@@ -211,15 +221,16 @@
         <h1>Shalonda Capers</h1>
         <p class="creds">M.Div., Th.M., ABD</p>
         <p class="role">PhD Candidate in Communication and Information Sciences</p>
-        <p class="lead">I study how institutions hear — or overlook — <strong>the knowledge Black mothers carry</strong>, and how better listening can change the way organizations serve families and communities.</p>
+        <p class="lead">She examines how institutions hear — or overlook — <strong>the knowledge Black mothers carry</strong>, and how better listening can change the way organizations serve families and communities.</p>
         <ul class="hero-facts">
           <li>Admitted to candidacy · Jan 2023</li>
           <li>Advisor · Dr. Jessy Ohl</li>
           <li>Anticipated completion · Spring 2027</li>
         </ul>
         <div class="hero-actions">
-          <a class="btn primary" href="#research">My research</a>
-          <a class="btn ghost" href="#golden-moms">Golden Moms work</a>
+          <a class="btn primary" href="#research">Explore Research</a>
+          <a class="btn ghost" href="#selected-scholarship">Selected Scholarship</a>
+          <a class="btn ghost" href="#golden-moms">Golden Moms</a>
         </div>
       </div>
       <figure class="hero-img" style="margin:0">
@@ -233,12 +244,12 @@
   <section id="about">
     <div class="section-head">
       <p class="kicker">About</p>
-      <h2>A practitioner-researcher who starts by listening</h2>
+      <h2>A Womanist communication scholar who starts by listening.</h2>
       <p class="identity">A community-engaged scholar and Womanist boundary spanner, working between community and academy.</p>
     </div>
     <div class="prose">
       <p>Shalonda Capers is a PhD candidate in Communication and Information Sciences at the University of Alabama. Her dissertation explores Black maternal knowledge — what Black mothers know from lived experience — and how institutions, particularly in healthcare, education, and faith communities, recognize or overlook that knowledge.</p>
-      <p>Her path to doctoral research runs through practice. A Womanist communication scholar with graduate degrees in theology from Candler School of Theology at Emory University (M.Div. 2014, Th.M. 2019), she is a community-engaged scholar and founder of Golden Moms who operationalizes her positionality as a Womanist boundary spanner — creating and disseminating scholarship that flows from community to academy. Employing the four tenets of womanism as both theory and method, she does intersectional, intergenerational work to build coalitions in and outside the academy, with a particular focus on Black motherhood — asking the thoughtful questions that surface what a system is missing.</p>
+      <p>Her path to doctoral research runs through practice. A Womanist communication scholar with graduate degrees in theology from Candler School of Theology at Emory University (M.Div. 2014, Th.M. 2019), she is a community-engaged scholar and founder of Golden Moms who operationalizes her positionality as a Womanist boundary spanner — creating and disseminating scholarship that flows from community to academy. Drawing upon the four tenets of womanism as both theory and method, she does intersectional, intergenerational work to build coalitions in and outside the academy, with a particular focus on Black motherhood — asking the thoughtful questions that surface what a system is missing.</p>
       <p>As a Womanist boundary spanner, Capers cultivates reciprocal relationships across disciplinary, institutional, and community boundaries, challenging conventional hierarchies of knowledge production and creating pathways through which community knowledge informs academic inquiry.</p>
       <p>That dual perspective shapes her work: rigorous qualitative inquiry grounded in real encounters between families and institutions, and a commitment to storytelling and advocacy that keeps mothers' own voices at the center.</p>
     </div>
@@ -255,13 +266,15 @@
     <div class="diss">
       <p class="kicker">Dissertation focus</p>
       <h3>How healthcare, education, and faith communities recognize — or overlook — the knowledge and experiences of Black mothers</h3>
-      <p>Using qualitative research and storytelling, the project examines the moments where maternal knowledge meets institutional systems, and what changes when that knowledge is taken seriously.</p>
+      <p>Drawing upon qualitative research and storytelling, the project examines the moments where maternal knowledge meets institutional systems, and what changes when that knowledge is taken seriously.</p>
     </div>
 
     <div class="central-q">
       <p class="q-label">Central research question</p>
       <blockquote>&ldquo;What becomes thinkable and possible when Black maternal knowledge is centered?&rdquo;</blockquote>
     </div>
+
+    <p class="method-statement">Capers&rsquo;s scholarship is grounded in Womanist theory and methodology, drawing upon narrative, lived experience, bibliographic inquiry, and community-engaged approaches to examine knowledge production and institutional practices.</p>
 
     <div class="contexts">
       <div class="card ctx">
@@ -309,6 +322,35 @@
       <span class="chip">Community engagement</span>
       <span class="chip">Advocacy</span>
       <span class="chip">How organizations serve people</span>
+    </div>
+  </section>
+
+  <!-- SELECTED SCHOLARSHIP -->
+  <section id="selected-scholarship">
+    <div class="section-head">
+      <h2>Selected Scholarship</h2>
+      <p>Contributions to Scholarly and Public Discourse</p>
+    </div>
+    <div class="selected-grid">
+      <div class="card sel-card">
+        <span class="sel-year">2024 · Sole-authored book chapter</span>
+        <p class="sel-title">&ldquo;&lsquo;Reading&rsquo; the Room&rdquo;</p>
+        <p class="sel-desc">Engages Womanist Canonical Praxis to examine Black motherhood and public librarianship as sites of knowledge production and meaning-making in the COVID-19 era.</p>
+        <p class="sel-link"><a href="https://doi.org/10.1108/S0065-283020240000055003">View publication</a></p>
+      </div>
+      <div class="card sel-card">
+        <span class="sel-year">2023 · Sole-authored book chapter</span>
+        <p class="sel-title">&ldquo;With Head and Heart&rdquo;</p>
+        <p class="sel-desc">Explores the possibilities of autoethnographic approaches to antiracist research within pediatric cancer communities.</p>
+        <p class="sel-link"><a href="https://doi.org/10.1108/S0065-283020230000052016">View publication</a></p>
+      </div>
+      <div class="card sel-card">
+        <span class="sel-year">2022 · Co-authored public scholarship</span>
+        <p class="sel-title">&ldquo;Toward the Preservation of Black Joy in Public Memory&rdquo;</p>
+        <p class="sel-desc">Challenges the predominance of Black trauma in public memory and advocates for the preservation of Black joy as a transformative dimension of Black communal life.</p>
+        <p class="sel-coauthors">Co-authored with Jessy Ohl and Caran Kennedy.</p>
+        <p class="sel-link"><a href="https://www.aaihs.org/toward-the-preservation-of-black-joy-in-public-memory/">Read publication</a></p>
+      </div>
     </div>
   </section>
 
@@ -479,16 +521,15 @@
   <!-- EXPERTISE -->
   <section id="expertise">
     <div class="section-head">
-      <p class="kicker">Expertise</p>
-      <h2>What colleagues and communities seek her for</h2>
+      <h2>Scholarly Interests &amp; Areas of Practice</h2>
     </div>
     <div class="expertise">
-      <div class="card exp"><h4><i></i>Research &amp; writing</h4><p>Qualitative inquiry, and turning complex material into clear, usable writing.</p></div>
-      <div class="card exp"><h4><i></i>Storytelling</h4><p>Helping people communicate ideas and experiences in ways institutions can hear.</p></div>
-      <div class="card exp"><h4><i></i>Community engagement</h4><p>Building programs and conversations that start with listening to the community.</p></div>
-      <div class="card exp"><h4><i></i>Program development</h4><p>Turning abstract ideas into practical, workable solutions and programs.</p></div>
-      <div class="card exp"><h4><i></i>Organizing complexity</h4><p>Sorting complex information, asking thoughtful questions, and finding the path through.</p></div>
-      <div class="card exp"><h4><i></i>Navigating hard moments</h4><p>Advice, perspective, and resources for people facing difficult situations.</p></div>
+      <div class="card exp"><h4><i></i>Womanist Scholarship</h4><p>Womanist intellectual traditions, theory, methodology, and praxis.</p></div>
+      <div class="card exp"><h4><i></i>Black Maternal Epistemology</h4><p>Black maternal knowledge production, circulation, and legitimacy.</p></div>
+      <div class="card exp"><h4><i></i>Community-Engaged Scholarship</h4><p>Cultivating reciprocal relationships between communities and the academy.</p></div>
+      <div class="card exp"><h4><i></i>Bibliographic Inquiry</h4><p>Mapping intellectual traditions and synthesizing interdisciplinary scholarship.</p></div>
+      <div class="card exp"><h4><i></i>Community Program Development</h4><p>Developing initiatives informed by community knowledge and needs.</p></div>
+      <div class="card exp"><h4><i></i>Intergenerational Facilitation</h4><p>Convening conversations that cultivate communal learning and knowledge-sharing.</p></div>
     </div>
   </section>
 
